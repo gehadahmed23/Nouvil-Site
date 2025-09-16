@@ -1,0 +1,89 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background : linear-gradient(#200016, #150830);
+    height: 100vh;
+    font-family: system-ui;
+}
+a{
+    text-decoration: none;
+    color: #fff;
+}
+header{
+    position: fixed;
+    width: 95%;
+    z-index: 100;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px;
+}
+header .logo {
+    text-transform: uppercase;
+    font-size: 30px;
+}
+header ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+}
+header ul li{
+    margin-right: 30px;
+}
+header ul li a{
+   padding: 6px 15px;
+   border-radius: 20px;
+}
+header ul li a:hover, .active{
+   background: #fff;
+   color: #22032b ;
+}
+.main{
+    position: relative;
+    height: 120vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.main::after {
+    content: '';  /* مطلوب للـ pseudo-element؛ يعمل عنصر وهمي فارغ */
+    position: absolute;  /* مطلق، علشان يطفو فوق الـ main بدون تأثير على التدفق */
+    bottom: 0;
+    width: 100%;  /* عرض كامل للـ parent (.main) */
+    height: 100px;  /* ارتفاع 100 بكسل (غيريه لو عايزة أكتر/أقل) */
+    background: linear-gradient(to top, #200016, transparent);  /* تدرج من الأسفل (لون داكن) للشفاف في الأعلى */
+}
+.main img{
+    position: absolute;
+    width: 100%;
+    height: 120vh;
+    object-fit: cover;
+    
+}
+#moon{
+    mix-blend-mode: screen;
+    transform: translateY(70px);
+}
+.nouvil{
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 30px;
+    transform: translateY(-180px);
+}
+.contant{
+    color: #fff;
+    padding: 30px;
+}
+h2{
+    margin: 20px;
+    font-size: 30px;
+}
+.contant p {
+    margin: 20px;
+}

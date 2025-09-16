@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<!-- saved from url=(0066)http://127.0.0.1:5500/Html%20and%20css%20and%20js%20app/index.html -->
+<html lang="en" style="--vsc-domain: &quot;127.0.0.1&quot;;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nouvil</title>
+    
+<link rel="stylesheet" href="./Nouvil_files/style.css"></head>
+<body>
+    <header>
+        <h1 class="logo"><a href="http://127.0.0.1:5500/Html%20and%20css%20and%20js%20app/index.html#">Nouvil</a></h1>
+        <nav class="nav-bar">
+            <ul>
+                <li><a href="http://127.0.0.1:5500/Html%20and%20css%20and%20js%20app/index.html#" class="active">Home</a></li>
+                <li><a href="http://127.0.0.1:5500/Html%20and%20css%20and%20js%20app/index.html#">Product</a></li>
+                <li><a href="http://127.0.0.1:5500/Html%20and%20css%20and%20js%20app/index.html#">Shop</a></li>
+                <li><a href="http://127.0.0.1:5500/Html%20and%20css%20and%20js%20app/index.html#">About</a></li>
+                <li><a href="http://127.0.0.1:5500/Html%20and%20css%20and%20js%20app/index.html#">Contect</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <section class="main">
+        <img src="./Nouvil_files/stars1.webp" id="stars">
+        <h2 class="nouvil">Nouvil</h2>
+        <img src="./Nouvil_files/moon2.webp" id="moon">
+        <img src="./Nouvil_files/mountains3.webp" id="mountains3">
+        <img src="./Nouvil_files/mountains4.webp" id="mountains4">
+        <img src="./Nouvil_files/river5.webp" id="river">
+        <img src="./Nouvil_files/boat6.webp" id="boat6">
+        <img src="./Nouvil_files/mountains7.webp" id="mountains7">
+    </section>
+    <section class="contant">
+        <div class="container">
+            <h2>Lorem ipsum dolor sit.</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia blanditiis molestiae rerum enim eos natus hic magni nulla fugit ex, molestias aperiam saepe unde consequatur eveniet cumque delectus sapiente. Corrupti, quas incidunt, aspernatur eum, hic repellendus nostrum ullam nisi dolor voluptatibus magnam beatae tempore placeat nihil recusandae fuga harum optio nobis ducimus ex ipsa? Dicta excepturi illum enim et dolorem soluta quos dolore eos iusto sequi quod officia nisi tenetur nostrum nihil fugit odit, aliquam amet numquam debitis nemo omnis nam? Et itaque minus beatae dicta doloribus vitae? Veniam consequuntur vitae quisquam illo unde magni laboriosam? Similique molestias inventore ullam.</p><br>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia blanditiis molestiae rerum enim eos natus hic magni nulla fugit ex, molestias aperiam saepe unde consequatur eveniet cumque delectus sapiente. Corrupti, quas incidunt, aspernatur eum, hic repellendus nostrum ullam nisi dolor voluptatibus magnam beatae tempore placeat nihil recusandae fuga harum optio nobis ducimus ex ipsa? Dicta excepturi illum enim et dolorem soluta quos dolore eos iusto sequi quod officia nisi tenetur nostrum nihil fugit odit, aliquam amet numquam debitis nemo omnis nam? Et itaque minus beatae dicta doloribus vitae? Veniam consequuntur vitae quisquam illo unde magni laboriosam? Similique molestias inventore ullam.</p><br>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia blanditiis molestiae rerum enim eos natus hic magni nulla fugit ex, molestias aperiam saepe unde consequatur eveniet cumque delectus sapiente. Corrupti, quas incidunt, aspernatur eum, hic repellendus nostrum ullam nisi dolor voluptatibus magnam beatae tempore placeat nihil recusandae fuga harum optio nobis ducimus ex ipsa? Dicta excepturi illum enim et dolorem soluta quos dolore eos iusto sequi quod officia nisi tenetur nostrum nihil fugit odit, aliquam amet numquam debitis nemo omnis nam? Et itaque minus beatae dicta doloribus vitae? Veniam consequuntur vitae quisquam illo unde magni laboriosam? Similique molestias inventore ullam.</p><br>
+        </div>
+    </section>
+    <script src="./Nouvil_files/script.js.download"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
